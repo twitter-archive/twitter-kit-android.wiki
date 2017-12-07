@@ -98,9 +98,7 @@ time, you may do so using the :code:`SessionManager`.
 Request User Email Address
 ==========================
 
-.. note:: Before using this feature, ensure that "Request email addresses from users" is checked for your Twitter app.
-
-To request a user's email, call the :code:`TwitterAuthClient#requestEmail` method, passing in a
+Before using this feature, ensure that "Request email addresses from users" is checked for your Twitter app (https://apps.twitter.com). To request a user's email, call the :code:`TwitterAuthClient#requestEmail` method, passing in a
 valid :code:`TwitterSession` and :code:`Callback`.
 
 .. code-block:: java
