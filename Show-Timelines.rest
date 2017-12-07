@@ -148,7 +148,7 @@ and the corresponding XML layout :code:`timeline.xml`, showing attribute values 
                   android:drawSelectorOnTop="false"/>
     </LinearLayout>
 
-.. figure:: https://developer.twitter.com/_images/user-timeline.png
+.. figure:: http://twitter.github.io/twitter-kit-android/images/user-timeline.png
    :width: 320px
    :alt: User Timeline
 
@@ -190,7 +190,7 @@ After you've created a collection, view it on twitter.com, and get the id from t
         }
     }
 
-.. figure:: https://developer.twitter.com/_images/collection-timeline.png
+.. figure:: http://twitter.github.io/twitter-kit-android/images/collection-timeline.png
    :width: 320px
    :alt: Collection Timeline
 
