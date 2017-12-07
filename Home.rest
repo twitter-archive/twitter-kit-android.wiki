@@ -20,4 +20,4 @@ Let users compose new Tweets as part of your app or share content discovered via
 
 Makes it easy to monetize your app by seamlessly displaying native ads from MoPub’s ad exchange in-line within your Twitter timelines. With just a few lines of code, you can automatically display engaging native ads inside Twitter timelines, implement the native ad best practices, and customize the ad display with light and dark themes that match the look and feel of your app.
 
-Check out our :doc:`installation page <installation>` to get started.
+Check out our `Installation <Getting-Started>`__ to get started.
