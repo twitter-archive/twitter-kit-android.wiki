@@ -3,6 +3,7 @@ TweetUi provides Tweet views to render Tweets in your app via code or in XML.
 **Features**
 
 * Two variants to choose from:
+
     * TweetView: Standard Tweet view with photo forward.
     * CompactTweetView: Tweet view with cropped photo, for use in list displays.
 * Tweet action buttons (favorite, share) can optionally be enabled.
