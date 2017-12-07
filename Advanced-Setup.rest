@@ -1,0 +1,35 @@
+Use Existing Twitter API Keys
+=============================
+
+You should use API keys from a Twitter app generated on https://apps.twitter.com.
+
+To use existing Twitter API Keys:
+
+#. Go to your Twitter application's settings at `Twitter's developer site <http://dev.twitter.com/apps>`__.
+#. Find your application and go to the permissions tab.
+#. Select the appropriate permissions for your needs (e.g. "Read and write")
+#. If you are using login, add a placeholder URL in the Callback URL field (eg. "http://placeholder.com").
+#. Click update settings.
+
+Although the callback URL will not be requested by Twitter Kit in your app, it :strong:`must` be set to a valid URL for the app to work with the SDK.
+
+.. image:: https://developer.twitter.com/_images/callback-url.png
+   :width: 300px
+
+Allow Log In with Twitter
+-------------------------
+
+If you wish to use Log In with Twitter, be sure that :strong:`Allow this application to be used to Sign in to Twitter` is checked:
+
+.. image:: https://developer.twitter.com/_images/signin-enabled.png
+   :width: 400px
+
+Additional Permissions
+----------------------
+
+If your app requires writing Tweets or accessing DM's you will need to enable additional permissions for your app.
+
+Changes to the application permission model will only take effect in access tokens obtained after the permission model change is saved. You will need to re-negotiate existing access tokens to alter the permission level associated with each of your application's users.
+
+.. image:: https://developer.twitter.com/_images/app-permissions.png
+   :width: 600px
