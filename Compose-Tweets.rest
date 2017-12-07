@@ -31,7 +31,7 @@ The image :code:`Uri` should be a :code:`Uri` using the :code:`content://` schem
       BuildConfig.APPLICATION_ID + ".file_provider",
       new File("/path/to/image"));
 
-.. image:: https://developer.twitter.com/_images/twitter-for-android-composer.png
+.. image:: http://twitter.github.io/twitter-kit-android/images/twitter-for-android-composer.png
     :width: 320px
 
 
@@ -43,7 +43,7 @@ Twitter Kit Native Composer
 
 The Twitter Kit Native Composer is a lightweight composer which lets users compose Tweets from within your application. It does not depend on the Twitter for Android app being installed.
 
-.. image:: https://developer.twitter.com/_images/native-composer.png
+.. image:: http://twitter.github.io/twitter-kit-android/images/native-composer.png
    :width: 320px
 
 Intent Builder
