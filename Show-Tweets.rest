@@ -15,7 +15,7 @@ Tweet Views
 
 TweetUi provides the :code:`TweetView` and :code:`CompactTweetView` views for rendering Tweets. The view constructors take a context, the Tweet to be rendered, and an optional `Styling`_.
 
-Tweets can be requested through the TwitterCore :ref:`Tweet API <tweet_api>` or :code:`TweetUtils` which will cache recent requests. Here is an example using :code:`TweetUtils` to load a Tweet and construct a Tweet view in the success callback.
+Tweets can be requested through the TwitterCore `Access Twitter’s REST API<Access-Twitter’s-REST-API>`__ or :code:`TweetUtils` which will cache recent requests. Here is an example using :code:`TweetUtils` to load a Tweet and construct a Tweet view in the success callback.
 
 .. code-block:: java
 
