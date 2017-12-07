@@ -13,7 +13,7 @@ To use existing Twitter API Keys:
 
 Although the callback URL will not be requested by Twitter Kit in your app, it :strong:`must` be set to a valid URL for the app to work with the SDK.
 
-.. image:: https://developer.twitter.com/_images/callback-url.png
+.. image:: http://twitter.github.io/twitter-kit-android/images/callback-url.png
    :width: 300px
 
 Allow Log In with Twitter
@@ -21,7 +21,7 @@ Allow Log In with Twitter
 
 If you wish to use Log In with Twitter, be sure that :strong:`Allow this application to be used to Sign in to Twitter` is checked:
 
-.. image:: https://developer.twitter.com/_images/signin-enabled.png
+.. image:: http://twitter.github.io/twitter-kit-android/images/signin-enabled.png
    :width: 400px
 
 Additional Permissions
@@ -31,5 +31,5 @@ If your app requires writing Tweets or accessing DM's you will need to enable ad
 
 Changes to the application permission model will only take effect in access tokens obtained after the permission model change is saved. You will need to re-negotiate existing access tokens to alter the permission level associated with each of your application's users.
 
-.. image:: https://developer.twitter.com/_images/app-permissions.png
+.. image:: http://twitter.github.io/twitter-kit-android/images/app-permissions.png
    :width: 600px
