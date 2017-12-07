@@ -16,7 +16,7 @@ a Login button with the following code:
 
 This will render a button that looks like:
 
-.. image:: https://developer.twitter.com/_images/signin-with-twitter.png
+.. image:: http://twitter.github.io/twitter-kit-android/images/signin-with-twitter.png
     :width: 320px
 
 
