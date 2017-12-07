@@ -64,20 +64,8 @@ protected void onActivityResult(int requestCode, int resultCode, Intent data) {
 }
 ```
 
-<div class="note">
-
-<div class="admonition-title">
-
-Note
-
-</div>
-
 If using the TwitterLoginButton in a Fragment, use the following steps
-instead.
-
-</div>
-
-Inside the Activity hosting the Fragment, pass the result from the
+instead. Inside the Activity hosting the Fragment, pass the result from the
 Activity to the Fragment.
 
 ``` sourceCode java
