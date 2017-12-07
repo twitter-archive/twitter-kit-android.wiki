@@ -123,7 +123,7 @@ If the email address is available, the success method is called with the email a
 Guest Authentication
 ====================
 
-Twitter supports two authentication types for a logged out Twitter experience. `Application authentication <https://dev.twitter.com/oauth/application-only>`_ allows an app to issue API requests on its behalf instead of the user’s; it is limited to requests that do not require a user context. This means, for example, that you *cannot* Tweet with application authentication, but you *can* get a user's last Tweet. See :doc:`access-rest-api`. Guest authentication is an extension to application authentication, but there are two major differences:
+Twitter supports two authentication types for a logged out Twitter experience. `Application authentication <https://dev.twitter.com/oauth/application-only>`_ allows an app to issue API requests on its behalf instead of the user’s; it is limited to requests that do not require a user context. This means, for example, that you *cannot* Tweet with application authentication, but you *can* get a user's last Tweet. See `Access Twitter’s REST API <Access-Twitter’s-REST-API>`__. Guest authentication is an extension to application authentication, but there are two major differences:
 
 1. Rate Limits
 --------------
