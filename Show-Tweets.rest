@@ -49,7 +49,7 @@ Tweets can be requested through the TwitterCore `Access Twitter’s REST API <Ac
         });
     }
 
-.. figure:: https://developer.twitter.com/_images/tweetview.png
+.. figure:: http://twitter.github.io/twitter-kit-android/images/tweetview.png
    :width: 320px
    :alt: TweetView with a photo
 
@@ -170,7 +170,7 @@ The desired style may be specified in the view's constructor.
         });
     }
 
-.. figure:: https://developer.twitter.com/_images/tweetview-dark-actions.png
+.. figure:: http://twitter.github.io/twitter-kit-android/images/tweetview-dark-actions.png
    :width: 320px
    :alt: XML TweetView
 
