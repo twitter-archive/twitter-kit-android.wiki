@@ -99,6 +99,6 @@ Once you’ve installed Twitter, the following sections contain more detailed do
 * `Log In with Twitter <Log-In-with-Twitter>`__
 * `Compose Tweets <Compose-Tweets>`__
 * `Show Tweets <Show-Tweets>`__
-* `Show-Timelines <Show-Timelines>`__
-* :doc:`monetize-with-mopub`
+* `Show Timelines <Show-Timelines>`__
+* `Monetize with MoPub <Monetize-With-MoPub>`__
 * :doc:`access-rest-api`
