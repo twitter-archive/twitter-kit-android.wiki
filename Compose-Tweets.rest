@@ -49,7 +49,7 @@ The Twitter Kit Native Composer is a lightweight composer which lets users compo
 Intent Builder
 --------------
 
-After :doc:`authenticating <log-in-with-twitter>` a user, build an :code:`Intent` to start the TweetComposer's :code:`ComposerActivity`.
+After authenticating a user, build an :code:`Intent` to start the TweetComposer's :code:`ComposerActivity`.
 
 .. code-block:: java
 
