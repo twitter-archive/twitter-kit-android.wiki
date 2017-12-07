@@ -101,4 +101,4 @@ Once you’ve installed Twitter, the following sections contain more detailed do
 * `Show Tweets <Show-Tweets>`__
 * `Show Timelines <Show-Timelines>`__
 * `Monetize with MoPub <Monetize-With-MoPub>`__
-* :doc:`access-rest-api`
+* `Access Twitter’s REST API <Access-Twitter’s-REST-API>`__
