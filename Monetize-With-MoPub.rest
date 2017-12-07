@@ -7,7 +7,7 @@ Twitter Kit provides easy integration with the `MoPub SDK <https://www.mopub.com
 Create a MoPub Account and Ad Unit
 ==================================
 
-.. note:: It is recommended that you create a new native ad unit ID for timeline ads.
+Note, it is recommended that you create a new native ad unit ID for timeline ads.
 
 Follow these 3 steps to set up an ad unit ID:
 
