@@ -92,11 +92,11 @@ Styling
         </declare-styleable>
     </resources>
 
-.. image:: _static/twitter-mopub-light-style.png
+.. image:: http://twitter.github.io/twitter-kit-android/images/twitter-mopub-light-style.png
   :width: 320px
 
 
-.. image:: _static/twitter-mopub-dark-style.png
+.. image:: http://twitter.github.io/twitter-kit-android/images/twitter-mopub-dark-style.png
   :width: 320px
 
 The :code:`tw__ad_LightStyle` is configured by default in :code:`TwitterStaticNativeAdRenderer`. The desired style can be specified as follows:
