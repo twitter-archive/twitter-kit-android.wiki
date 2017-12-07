@@ -21,7 +21,7 @@ The permission screen shown when calling :code:`TwitterAuthClient#requestEmail()
 
 :strong:`App card creation removed from composer`
 
-Twitter Kit no longer supports programmatic creation of App Cards through the native composer. The native composer will remain and will be expanded to include additional features in the coming months. For more details see :doc:`Compose Tweets <Compose-Tweets>`__
+Twitter Kit no longer supports programmatic creation of App Cards through the native composer. The native composer will remain and will be expanded to include additional features in the coming months. For more details see `Compose Tweets <Compose-Tweets>`__
 
 - [Removed] The :code:`Card` class and :code:`ComposerActivity.Builder#card` method was removed.
 - [Added] The :code:`ComposerActivity.Builder#image` method was added for attaching an image to the Tweet.
