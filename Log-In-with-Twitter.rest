@@ -128,16 +128,16 @@ Twitter supports two authentication types for a logged out Twitter experience. `
 1. Rate Limits
 --------------
 
-When using application authentication, rate limits are determined globally for the entire app. For example, an app can make 300 requests every 15 minutes against the `GET statuses/user_timeline <https://dev.twitter.com/rest/reference/get/statuses/user_timeline>`_ endpoint. This means that if your mobile app is being concurrently used by 100 users – those 300 requests are *shared* by 100 users. On the other hand, guest authentication rate limits scale – *each* of those 100 users will now be allocated 180 requests every 15 minutes.
+When using application authentication, rate limits are determined globally for the entire app. For example, an app can make 300 requests every 15 minutes against the `GET statuses/user_timeline <https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-user_timeline>`_ endpoint. This means that if your mobile app is being concurrently used by 100 users – those 300 requests are *shared* by 100 users. On the other hand, guest authentication rate limits scale – *each* of those 100 users will now be allocated 180 requests every 15 minutes.
 
 Internally, Twitter Kit calls a number of endpoints, notably:
 
-- `GET lists/statuses <https://dev.twitter.com/rest/reference/get/lists/statuses>`_
-- `GET search/tweets <https://dev.twitter.com/rest/reference/get/search/tweets>`_
-- `GET statuses/user_timeline <https://dev.twitter.com/rest/reference/get/statuses/user_timeline>`_
-- `GET statuses/show/:id <https://dev.twitter.com/rest/reference/get/statuses/show/%3Aid>`_
-- `GET statuses/lookup <https://dev.twitter.com/rest/reference/get/statuses/lookup>`_
-- `GET collections/entries <https://dev.twitter.com/rest/reference/get/collections/entries>`_
+- `GET lists/statuses <https://developer.twitter.com/en/docs/accounts-and-users/create-manage-lists/api-reference/get-lists-statuses>`_
+- `GET search/tweets <https://developer.twitter.com/en/docs/tweets/search/api-reference/get-search-tweets>`_
+- `GET statuses/user_timeline <https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-user_timeline>`_
+- `GET statuses/show/:id <https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-show-id>`_
+- `GET statuses/lookup <https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-lookup>`_
+- `GET collections/entries <https://developer.twitter.com/en/docs/tweets/curate-a-collection/api-reference/get-collections-entries>`_
 
 These endpoints are rate limited to 180 requests per 15 minutes under guest authentication, the exception being GET collection/entries which is limited to 1000 requests per 15 minutes.
 
