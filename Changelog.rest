@@ -241,6 +241,12 @@ Twitter
 TwitterCore
 ===========
 
+3.2.0 Nov 13, 2017
+-------------------
+
+* Fixed issue that caused startup delays
+* Moved build to Java 8
+
 3.1.0 July 26, 2017
 -------------------
 
@@ -379,6 +385,11 @@ TwitterCore
 TweetComposer
 =============
 
+3.2.0 Nov 13, 2017
+-------------------
+
+* Moved build to Java 8
+
 3.1.0 July 26, 2017
 -------------------
 
@@ -455,6 +466,12 @@ TweetComposer
 
 TweetUi
 =======
+
+3.2.0 Nov 13, 2017
+-------------------
+
+* Moved build to Java 8
+* Narrowed support-v4 dependency to support-compat and support-core-ui
 
 3.1.0 July 26, 2017
 -------------------
