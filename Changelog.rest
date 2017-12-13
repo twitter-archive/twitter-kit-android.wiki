@@ -1,6 +1,12 @@
 Twitter
 =======
 
+3.2.0 Nov 13, 2017
+-------------------
+
+* Fixed issue that caused startup delays
+* Moved build to Java 8
+
 3.1.1 August 10, 2017
 ---------------------
 
@@ -236,8 +242,6 @@ Twitter
 * Improved layout preview of tweet views
 * Bug fixes
 
-.. _twitter-core:
-
 TwitterCore
 ===========
 
@@ -380,8 +384,6 @@ TwitterCore
 
 * Added logInGuest method to TwitterCore to enable guest access to statuses endpoints user_timeline, show, and lookup, search/tweets, and favorites/list
 
-.. _tweet-composer:
-
 TweetComposer
 =============
 
@@ -461,8 +463,6 @@ TweetComposer
 
 0.7.3: February 26, 2015
 ------------------------
-
-.. _tweet-ui:
 
 TweetUi
 =======
