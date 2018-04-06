@@ -3,6 +3,7 @@ Twitter
 
 3.2.0 Nov 13, 2017
 -------------------
+[Breaking Change - requires Java 8 language features enabled]
 
 * Fixed issue that caused startup delays
 * Moved build to Java 8
